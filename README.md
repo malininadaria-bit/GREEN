@@ -1,11 +1,5 @@
 # Green — Home Goods Landing Page
 
-A static landing page for the GREEN home goods brand.
-Built with plain HTML, CSS, and vanilla JavaScript — no frameworks, no build tools.
-Ready to deploy on GitHub Pages in minutes.
-
----
-
 ## Project structure
 
 ```
