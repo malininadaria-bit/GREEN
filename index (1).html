@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green — Home Goods</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">Green</div>
+    <div class="nav-links">
+      <a href="#decor">Home Decor</a>
+      <a href="#textiles">Textiles</a>
+      <a href="#homewear">Homewear</a>
+      <a href="#about">About</a>
+    </div>
+    <button class="nav-hamburger" aria-label="Open menu" onclick="toggleMenu()">&#9776;</button>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="#decor" onclick="toggleMenu()">Home Decor</a>
+    <a href="#textiles" onclick="toggleMenu()">Textiles</a>
+    <a href="#homewear" onclick="toggleMenu()">Homewear</a>
+    <a href="#about" onclick="toggleMenu()">About</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <!--
+      PHOTO INSTRUCTIONS:
+      Replace hero-bg with your banner photo.
+      In css/style.css, find .hero and set:
+        background-image: url('../images/banner.jpg');
+      Recommended: use Mockup_4 - Banner.png
+    -->
+    <div class="hero-content">
+      <p class="eyebrow">Home Goods &amp; Textiles</p>
+      <h1 class="hero-title">Green</h1>
+      <p class="hero-slogan">aesthetic. cozy. timeless.</p>
+      <a href="#cta" class="btn btn-light">Explore the collection</a>
+    </div>
+    <div class="hero-photos">
+      <!--
+        Replace these divs with <img> tags pointing to your photos.
+        Example:
+        <div class="hero-photo hero-photo--tall">
+          <img src="images/mockup-social.jpg" alt="Green home goods lifestyle" />
+        </div>
+        Recommended photos: Mockup_5 (tall left), Mockup_2 + Mockup_1 (right column)
+      -->
+      <div class="hero-photo hero-photo--tall">
+        <span class="photo-label">Lifestyle photo</span>
+      </div>
+      <div class="hero-photo">
+        <span class="photo-label">Product</span>
+      </div>
+      <div class="hero-photo">
+        <span class="photo-label">Product</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUE PROPOSITION -->
+  <section class="section value" id="about">
+    <div class="value-text">
+      <p class="section-label">Value proposition</p>
+      <h2 class="section-title">Crafted from <em>exceptional materials</em></h2>
+      <div class="features">
+        <div class="feature">
+          <span class="feature-num">I</span>
+          <div class="feature-body">
+            <h3>Exclusive Vicuña wool</h3>
+            <p>Among the rarest natural fibres in the world — impossibly soft, naturally temperature-regulating.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="feature-num">II</span>
+          <div class="feature-body">
+            <h3>Natural dyes on proper fabrics</h3>
+            <p>Plant-based pigments fixed on linen and cotton — colour that deepens, never fades cheaply.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="feature-num">III</span>
+          <div class="feature-body">
+            <h3>Shell Cordovan leather</h3>
+            <p>The most durable leather in the world. Wears a patina, not a crease.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="value-visual">
+      <!--
+        Replace this div with an <img> tag:
+        <img src="images/mockup-kitchenware.jpg" alt="Green glass kitchenware set" />
+        Recommended: Mockup_2 - kitchenware.png
+      -->
+      <span class="photo-label">Product mockup</span>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section class="proof" id="textiles">
+    <p class="section-label proof-label">Social proof</p>
+    <h2 class="section-title proof-title">Worn everywhere.<br>Made to last.</h2>
+    <div class="proof-grid">
+      <!--
+        Replace each .proof-item with real photos.
+        Example:
+        <div class="proof-item">
+          <img src="images/mockup-sleepers.jpg" alt="Green sleepers on a green rug" />
+          <div class="proof-caption">
+            <p>Sleepers</p>
+            <span>Buenos Aires, June</span>
+          </div>
+        </div>
+        Recommended photos:
+        Item 1: Mockup_1 - sleepers.png       → Buenos Aires, June
+        Item 2: Mockup_2 - kitchenware.png    → New York, October
+        Item 3: Mockup_3 - hat.png            → Moroccan countryside, July
+        Item 4: Mockup_5 - social_media.png   → Copenhagen, February
+      -->
+      <div class="proof-item">
+        <span class="photo-label">Product photo</span>
+        <div class="proof-caption">
+          <p>Sleepers</p>
+          <span>Buenos Aires, June</span>
+        </div>
+      </div>
+      <div class="proof-item">
+        <span class="photo-label">Product photo</span>
+        <div class="proof-caption">
+          <p>Kitchenware</p>
+          <span>New York, October</span>
+        </div>
+      </div>
+      <div class="proof-item">
+        <span class="photo-label">Product photo</span>
+        <div class="proof-caption">
+          <p>Beanie hat</p>
+          <span>Moroccan countryside, July</span>
+        </div>
+      </div>
+      <div class="proof-item">
+        <span class="photo-label">Product photo</span>
+        <div class="proof-caption">
+          <p>Home textiles</p>
+          <span>Copenhagen, February</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="cta" id="cta">
+    <p class="section-label">Final CTA</p>
+    <h2 class="cta-title">Experience<br><em>Green</em></h2>
+    <p class="cta-sub">Home Decor · Home Textile · Comfy Homewear</p>
+    <nav class="categories" aria-label="Product categories">
+      <a href="#decor" id="decor">Home Decor</a>
+      <a href="#textiles">Textiles</a>
+      <a href="#homewear" id="homewear">Homewear</a>
+      <a href="#gifts">Gifts</a>
+    </nav>
+    <a href="#contact-form" class="btn btn-outline">Experience Green</a>
+
+    <div class="form-wrap" id="contact-form">
+      <p class="form-title">Stay in touch</p>
+      <form onsubmit="handleSubmit(event)">
+        <div class="field">
+          <input type="text" id="name" name="name" placeholder="Name" required />
+        </div>
+        <div class="field">
+          <input type="email" id="email" name="email" placeholder="Email" required />
+        </div>
+        <div class="field">
+          <input type="text" id="question" name="question" placeholder="Question (optional)" />
+        </div>
+        <div class="field-check">
+          <input type="checkbox" id="subscribe" name="subscribe" />
+          <label for="subscribe">Subscribe to news</label>
+        </div>
+        <button type="submit" class="btn btn-dark btn-full">Send</button>
+      </form>
+      <p class="form-success" id="formSuccess">Thank you — we'll be in touch.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="about">
+    <div class="footer-logo">Green</div>
+    <div class="footer-info">green.home · @green.home · hello@green.home</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
